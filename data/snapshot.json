@@ -13,8 +13,8 @@
     "market_value": 1485258691.22,
     "rolling_20d_net_invested": -745674146.11,
     "inventory_net_cost": 1342476090.362977,
-    "inventory_profit": 142782600.8570227,
-    "inventory_return": 0.10635764903523706
+    "inventory_profit": 142782600.85702276,
+    "inventory_return": 0.1063576490352371
   },
   "behavior_profile": {
     "closed_signals": 124,
